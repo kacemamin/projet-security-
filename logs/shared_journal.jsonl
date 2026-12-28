@@ -1,0 +1,43 @@
+{"timestamp": "2026-12-28T17:09:11+01:00", "user": "utilisateur1", "action": "CALCULATOR_APP_OPENED", "identifier": "UTILISATEUR1", "result": "SUCCESS"}
+{"timestamp": "2026-12-28T17:09:22+01:00", "user": "utilisateur2", "action": "OPERATOR_APP_OPENED", "identifier": "UTILISATEUR2", "result": "SUCCESS"}
+{"timestamp": "2026-12-28T17:09:22+01:00", "user": "utilisateur2", "action": "SCENARIO_LOADED", "identifier": "Profil complet", "result": "FILES=4 AVAILABLE=4 BLOCKED=0 MODE=IN_MEMORY"}
+{"timestamp": "2026-12-28T17:09:22+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F01", "result": "NAME=archive_opale_613.txt STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:09:22+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F02", "result": "NAME=notes_fictives.txt STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:09:22+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F03", "result": "NAME=rapport_fictif.pdf STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:09:22+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F04", "result": "NAME=archive_fictive.zip STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:09:51+01:00", "user": "utilisateur2", "action": "SCENARIO_LOADED", "identifier": "Profil complet", "result": "FILES=4 AVAILABLE=4 BLOCKED=0 MODE=IN_MEMORY"}
+{"timestamp": "2026-12-28T17:09:51+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F01", "result": "NAME=archive_opale_613.txt STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:09:51+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F02", "result": "NAME=notes_fictives.txt STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:09:51+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F03", "result": "NAME=rapport_fictif.pdf STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:09:51+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F04", "result": "NAME=archive_fictive.zip STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:10:07+01:00", "user": "utilisateur1", "action": "CALCULATION", "identifier": "CALCULATRICE", "result": "EXPRESSION=5*99 RESULT=495"}
+{"timestamp": "2026-12-28T17:10:07+01:00", "user": "utilisateur2", "action": "CALCULATOR_ACTIVITY_DETECTED", "identifier": "UTILISATEUR1", "result": "PERMISSION_DEMO_GRANTED COUNT=1"}
+{"timestamp": "2026-12-28T17:10:22+01:00", "user": "utilisateur2", "action": "PROFILE_CONFIGURED", "identifier": "PROFIL_FICTIF", "result": "IDENTIFIANTS=3 COOKIES=4 HISTORIQUE=5"}
+{"timestamp": "2026-12-28T17:10:25+01:00", "user": "utilisateur2", "action": "PROFILE_CATEGORY_PROCESSED", "identifier": "IDENTIFIANTS", "result": "ENTRIES=3"}
+{"timestamp": "2026-12-28T17:10:25+01:00", "user": "utilisateur2", "action": "PROFILE_CATEGORY_PROCESSED", "identifier": "COOKIES", "result": "ENTRIES=4"}
+{"timestamp": "2026-12-28T17:10:25+01:00", "user": "utilisateur2", "action": "PROFILE_CATEGORY_PROCESSED", "identifier": "HISTORIQUE", "result": "ENTRIES=5"}
+{"timestamp": "2026-12-28T17:10:25+01:00", "user": "utilisateur2", "action": "PROFILE_READ_COMPLETE", "identifier": "PROFIL_FICTIF", "result": "TOTAL_ENTRIES=12"}
+{"timestamp": "2026-12-28T17:10:34+01:00", "user": "utilisateur2", "action": "BLOCK", "identifier": "F01", "result": "SUCCESS"}
+{"timestamp": "2026-12-28T17:10:34+01:00", "user": "utilisateur2", "action": "BLOCK", "identifier": "F02", "result": "SUCCESS"}
+{"timestamp": "2026-12-28T17:10:34+01:00", "user": "utilisateur2", "action": "BLOCK", "identifier": "F03", "result": "SUCCESS"}
+{"timestamp": "2026-12-28T17:10:34+01:00", "user": "utilisateur2", "action": "BLOCK", "identifier": "F04", "result": "SUCCESS"}
+{"timestamp": "2026-12-28T17:10:34+01:00", "user": "utilisateur2", "action": "INCIDENT_SUMMARY", "identifier": "Profil complet", "result": "ATTEMPTS=4 STATE_CHANGES=4 DISTINCT_BLOCKED=4"}
+{"timestamp": "2026-12-28T17:11:06+01:00", "user": "utilisateur2", "action": "SCENARIO_LOADED", "identifier": "Profil complet", "result": "FILES=4 AVAILABLE=4 BLOCKED=0 MODE=IN_MEMORY"}
+{"timestamp": "2026-12-28T17:11:06+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F01", "result": "NAME=archive_opale_613.txt STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:11:06+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F02", "result": "NAME=notes_fictives.txt STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:11:06+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F03", "result": "NAME=rapport_fictif.pdf STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:11:06+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F04", "result": "NAME=archive_fictive.zip STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:11:19+01:00", "user": "utilisateur2", "action": "SCENARIO_LOADED", "identifier": "Profil incomplet — historique absent", "result": "FILES=3 AVAILABLE=2 BLOCKED=1 MODE=IN_MEMORY"}
+{"timestamp": "2026-12-28T17:11:19+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F01", "result": "NAME=archive_opale_613.txt STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:11:19+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F02", "result": "NAME=photo_fictive.png STATE=BLOQUE"}
+{"timestamp": "2026-12-28T17:11:19+01:00", "user": "utilisateur2", "action": "FILE_INITIALIZED", "identifier": "F03", "result": "NAME=archive_fictive.zip STATE=DISPONIBLE"}
+{"timestamp": "2026-12-28T17:12:14+01:00", "user": "utilisateur2", "action": "PROFILE_CATEGORY_PROCESSED", "identifier": "IDENTIFIANTS", "result": "ENTRIES=2"}
+{"timestamp": "2026-12-28T17:12:14+01:00", "user": "utilisateur2", "action": "PROFILE_CATEGORY_PROCESSED", "identifier": "COOKIES", "result": "ENTRIES=3"}
+{"timestamp": "2026-12-28T17:12:14+01:00", "user": "utilisateur2", "action": "PROFILE_CATEGORY_ABSENT", "identifier": "HISTORIQUE", "result": "ABSENTE ENTRIES=0"}
+{"timestamp": "2026-12-28T17:12:14+01:00", "user": "utilisateur2", "action": "PROFILE_READ_COMPLETE", "identifier": "PROFIL_FICTIF", "result": "TOTAL_ENTRIES=5"}
+{"timestamp": "2026-12-28T17:12:42+01:00", "user": "utilisateur2", "action": "BLOCK_SELECTED", "identifier": "F01", "result": "SUCCESS"}
+{"timestamp": "2026-12-28T17:18:53+01:00", "user": "utilisateur2", "action": "CALCULATOR_ACTIVITY_ENDED", "identifier": "UTILISATEUR1", "result": "BLOCK_ACTIONS_DISABLED"}
+{"timestamp": "2026-12-28T17:18:54+01:00", "user": "utilisateur2", "action": "CALCULATOR_ACTIVITY_DETECTED", "identifier": "UTILISATEUR1", "result": "PERMISSION_DEMO_GRANTED COUNT=1"}
+{"timestamp": "2026-12-28T17:26:11+01:00", "user": "utilisateur1", "action": "CALCULATOR_APP_CLOSED", "identifier": "UTILISATEUR1", "result": "SUCCESS"}
+{"timestamp": "2026-12-28T17:26:11+01:00", "user": "utilisateur2", "action": "CALCULATOR_ACTIVITY_ENDED", "identifier": "UTILISATEUR1", "result": "BLOCK_ACTIONS_DISABLED"}
+{"timestamp": "2026-12-28T17:26:12+01:00", "user": "utilisateur2", "action": "OPERATOR_APP_CLOSED", "identifier": "UTILISATEUR2", "result": "SUCCESS — IN_MEMORY_STATE_DISCARDED"}

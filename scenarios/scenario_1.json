@@ -1,0 +1,29 @@
+{
+  "scenario_name": "Profil complet",
+  "browser_profile": {
+    "identifiants": [
+      "identifiant_fictif_01",
+      "identifiant_fictif_02",
+      "identifiant_fictif_03"
+    ],
+    "cookies": [
+      "cookie_fictif_01",
+      "cookie_fictif_02",
+      "cookie_fictif_03",
+      "cookie_fictif_04"
+    ],
+    "historique": [
+      "historique_fictif_01",
+      "historique_fictif_02",
+      "historique_fictif_03",
+      "historique_fictif_04",
+      "historique_fictif_05"
+    ]
+  },
+  "files": [
+    {"id": "F01", "name": "archive_opale_613.txt", "state": "disponible"},
+    {"id": "F02", "name": "notes_fictives.txt", "state": "disponible"},
+    {"id": "F03", "name": "rapport_fictif.pdf", "state": "disponible"},
+    {"id": "F04", "name": "archive_fictive.zip", "state": "disponible"}
+  ]
+}

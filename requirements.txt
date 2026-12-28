@@ -1,0 +1,1 @@
+# Tkinter est inclus dans Python sur Windows ; aucune dépendance externe nécessaire.

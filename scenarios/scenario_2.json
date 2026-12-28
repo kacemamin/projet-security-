@@ -1,0 +1,12 @@
+{
+  "scenario_name": "Profil incomplet — historique absent",
+  "browser_profile": {
+    "identifiants": ["identifiant_fictif_10", "identifiant_fictif_11"],
+    "cookies": ["cookie_fictif_10", "cookie_fictif_11", "cookie_fictif_12"]
+  },
+  "files": [
+    {"id": "F01", "name": "archive_opale_613.txt", "state": "disponible"},
+    {"id": "F02", "name": "photo_fictive.png", "state": "bloque"},
+    {"id": "F03", "name": "archive_fictive.zip", "state": "disponible"}
+  ]
+}
