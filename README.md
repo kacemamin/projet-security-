@@ -139,8 +139,8 @@ SilentExecution/
 
 ## 11. Auteurs et aide extérieure
 
-- Étudiant 1 : [Nom et prénom]
-- Étudiant 2 : [Nom et prénom, si binôme]
+- Étudiant 1 : [kacem amin oueslati]
+- Étudiant 2 : [adem brahem]
 
 **Aide extérieure déclarée :** utilisation d’un assistant IA conversationnel (ChatGPT) pour la revue des exigences, la relecture, le débogage et l’amélioration de la documentation. L’équipe doit vérifier le fonctionnement du programme et être capable d’expliquer chaque partie du code.
 
